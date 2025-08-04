@@ -1,0 +1,5 @@
+Machine learning is a method of data analysis that automates analytical model building.
+Natural language processing helps machines understand human language.
+Chatbots use AI to simulate human conversation.
+Artificial intelligence is the broader concept of machines being able to carry out tasks in a smart way.
+Deep learning is a subset of machine learning.
